@@ -11,9 +11,9 @@ I wanted to fix that and make the routine seamless to track... presenting 🥁 *
 
 ### What's Under the Hood
 
-* **The Hardware:** I engineered a smart IoT device powered by an ESP32 microcontroller.
+* **The Hardware:** Building a smart IoT device powered by an ESP32 microcontroller.
 * **The AI Brain:** The device talks to a super-vigilant AI backend that handles the data crunching, schedule tracking, and state management.
-* **Smart Spacing:** You have to wait between different drops so you don't wash out the meds. AcuLens enforces a strict 10-minute spacing rule, so every drop actually works.
+* **Smart Spacing:** You have to wait between different drops so you don't wash out the medication. AcuLens enforces a strict 10-minute spacing rule, so every drop actually works.
 * **Automated Tapering:** The AI automatically tracks the complex daily tapering schedules, so patients never have to guess how many drops are left.
 * **Caregiver Superpowers:** The system shoots reminder notifications straight to the caregiver's phone. And, if they notice a side effect or symptom, they can log it instantly for permanent storage.
 
